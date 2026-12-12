@@ -174,6 +174,7 @@ This repository tracks solved DSA problems.
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1872-stone-game-viii) |
+| [1925-count-square-sum-triples](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1925-count-square-sum-triples) |
 | [1927-sum-game](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1927-sum-game) |
 | [3360-stone-removal-game](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -286,6 +287,7 @@ This repository tracks solved DSA problems.
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1534-count-good-triplets) |
+| [1925-count-square-sum-triples](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1925-count-square-sum-triples) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3483-unique-3-digit-even-numbers) |
