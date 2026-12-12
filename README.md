@@ -27,6 +27,7 @@ This repository tracks solved DSA problems.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1534-count-good-triplets](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1534-count-good-triplets) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -282,6 +283,7 @@ This repository tracks solved DSA problems.
 ## Enumeration
 |  |
 | ------- |
+| [1534-count-good-triplets](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1534-count-good-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3483-unique-3-digit-even-numbers) |
