@@ -213,6 +213,7 @@ This repository tracks solved DSA problems.
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1927-sum-game) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2243-calculate-digit-sum-of-a-string) |
