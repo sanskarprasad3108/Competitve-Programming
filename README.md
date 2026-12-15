@@ -36,6 +36,7 @@ This repository tracks solved DSA problems.
 | [1818-minimum-absolute-sum-difference](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1818-minimum-absolute-sum-difference) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1872-stone-game-viii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1872-stone-game-viii) |
+| [1992-find-all-groups-of-farmland](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -353,6 +354,7 @@ This repository tracks solved DSA problems.
 | [1202-smallest-string-with-swaps](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1254-number-of-closed-islands) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -369,6 +371,7 @@ This repository tracks solved DSA problems.
 | [1096-brace-expansion-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
@@ -395,6 +398,7 @@ This repository tracks solved DSA problems.
 | [0766-toeplitz-matrix](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0766-toeplitz-matrix) |
 | [0835-image-overlap](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3568-minimum-moves-to-clean-the-classroom) |
