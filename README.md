@@ -76,6 +76,7 @@ This repository tracks solved DSA problems.
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3903-smallest-stable-index-i) |
@@ -299,6 +300,7 @@ This repository tracks solved DSA problems.
 | [3483-unique-3-digit-even-numbers](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3483-unique-3-digit-even-numbers) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3886-sum-of-sortable-integers) |
 ## Two Pointers
 |  |
