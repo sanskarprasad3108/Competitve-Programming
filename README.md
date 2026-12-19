@@ -36,6 +36,7 @@ This repository tracks solved DSA problems.
 | [1818-minimum-absolute-sum-difference](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1818-minimum-absolute-sum-difference) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1872-stone-game-viii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1872-stone-game-viii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -221,6 +222,7 @@ This repository tracks solved DSA problems.
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2301-match-substring-after-replacement) |
@@ -307,6 +309,7 @@ This repository tracks solved DSA problems.
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
