@@ -172,6 +172,7 @@ This repository tracks solved DSA problems.
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0012-integer-to-roman) |
+| [0319-bulb-switcher](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0836-rectangle-overlap) |
 | [1154-day-of-the-year](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1154-day-of-the-year) |
@@ -662,4 +663,8 @@ This repository tracks solved DSA problems.
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
