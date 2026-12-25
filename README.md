@@ -174,6 +174,7 @@ This repository tracks solved DSA problems.
 | [0012-integer-to-roman](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0012-integer-to-roman) |
 | [0319-bulb-switcher](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0836-rectangle-overlap) |
 | [1154-day-of-the-year](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1154-day-of-the-year) |
 | [1201-ugly-number-iii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1201-ugly-number-iii) |
@@ -361,6 +362,7 @@ This repository tracks solved DSA problems.
 | [0501-find-mode-in-binary-search-tree](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0938-range-sum-of-bst) |
@@ -380,6 +382,7 @@ This repository tracks solved DSA problems.
 | [0301-remove-invalid-parentheses](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0301-remove-invalid-parentheses) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1096-brace-expansion-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1202-smallest-string-with-swaps) |
@@ -402,6 +405,7 @@ This repository tracks solved DSA problems.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3841-palindromic-path-queries-in-a-tree) |
