@@ -77,6 +77,7 @@ This repository tracks solved DSA problems.
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3886-sum-of-sortable-integers) |
@@ -282,6 +283,7 @@ This repository tracks solved DSA problems.
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3842-toggle-light-bulbs](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
 |  |
@@ -353,6 +355,7 @@ This repository tracks solved DSA problems.
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3842-toggle-light-bulbs](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Depth-First Search
@@ -477,6 +480,7 @@ This repository tracks solved DSA problems.
 | [3360-stone-removal-game](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3842-toggle-light-bulbs) |
 ## Segment Tree
 |  |
 | ------- |
