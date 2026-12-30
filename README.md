@@ -38,6 +38,7 @@ This repository tracks solved DSA problems.
 | [1872-stone-game-viii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1872-stone-game-viii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -230,6 +231,7 @@ This repository tracks solved DSA problems.
 | [1927-sum-game](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2301-match-substring-after-replacement) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -272,6 +274,7 @@ This repository tracks solved DSA problems.
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2301-match-substring-after-replacement) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2747-count-zero-request-servers](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2747-count-zero-request-servers) |
@@ -300,6 +303,7 @@ This repository tracks solved DSA problems.
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
