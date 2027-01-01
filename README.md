@@ -92,6 +92,7 @@ This repository tracks solved DSA problems.
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0410-split-array-largest-sum) |
 | [1201-ugly-number-iii](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/1201-ugly-number-iii) |
@@ -681,4 +682,8 @@ This repository tracks solved DSA problems.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sanskarprasad3108/Competitve-Programming/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
